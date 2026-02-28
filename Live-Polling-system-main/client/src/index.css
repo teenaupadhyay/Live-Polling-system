@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #7765DA;
+  --color-primary-blue: #5767D0;
+  --color-primary-deep: #4F0DCE;
+  --color-light-bg: #F2F2F2;
+  --color-dark: #373737;
+  --color-muted: #6E6E6E;
+  --color-white: #FFFFFF;
+  --color-accent: #FF6B6B;
+  --color-success: #4CAF50;
+  --color-warning: #FF9800;
+  --color-border: #E5E7EB;
+  --color-option-a: #7765DA;
+  --color-option-b: #FF6B6B;
+  --color-option-c: #4CAF50;
+  --color-option-d: #FF9800;
+}
+
+body {
+  font-family: 'Poppins', 'Inter', 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.btn-gradient {
+  background: linear-gradient(135deg, #7765DA 0%, #5767D0 50%, #4F0DCE 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-gradient::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -60%;
+  width: 40%;
+  height: 200%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.15),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.5s;
+}
+
+.btn-gradient:hover::after {
+  left: 120%;
+}
+
+.badge-gradient {
+  background: linear-gradient(135deg, #7765DA 0%, #4F0DCE 100%);
+}
+
+.bar-gradient {
+  background: linear-gradient(90deg, #7765DA 0%, #5767D0 60%, #4F0DCE 100%);
+}
